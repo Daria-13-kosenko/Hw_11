@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: antiquewhite;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.nav {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  margin: 50px;
+}
+.nav a {
+  color: rgb(9, 9, 39);
+  text-decoration: none;
+  font-size: 20px;
+}
+.nav a :active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+button {
+  padding: 10px 20px;
+  background-color: rgb(76, 122, 107);
+  color: aliceblue;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  opacity: 0.8;
+}
+.box {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  margin: 100px;
+}
+.list {
+  display: grid;
+  justify-content: center;
+}
+.artList {
+  list-style: none;
+}
+.art {
+  text-decoration: none;
+  color: black;
+}
+.artBox {
+  display: grid;
+  justify-content: center;
+  gap: 10px;
+}
